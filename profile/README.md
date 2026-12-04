@@ -1,14 +1,32 @@
 # PQ Code Package
 
-The PQ Code Package project is a collection of open source projects aiming to build high-assurance software implementations of standards-track post-quantum cryptography algorithms.  The PQCP is a project within the [Linux Foundation](https://linuxfoundation.org/) as part of the [Post-Quantum Cryptography Alliance](https://pqca.org/).
+The PQ Code Package (PQCP) provides high-assurance software implementations of standards-track post-quantum cryptography algorithms.
 
-## News
+The PQCP is a project within the [Linux Foundation](https://linuxfoundation.org/) as part of the [Post-Quantum
+Cryptography Alliance](https://pqca.org/).
 
-See our April 2025 blog post [https://pqca.org/blog/2025/post-quantum-cryptography-alliance-one-year-anniversary/](https://pqca.org/blog/2025/post-quantum-cryptography-alliance-one-year-anniversary/) for the year-one review of the Post-Quantum Cryptography Alliance.
+## NEWS (04/12/2026)
+
+The NSA [advises](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+the "immediate transition to Post-Quantum Cryptography".
+
+Our ML-KEM (FIPS 203) and ML-DSA (FIPS 204) implementations [mlkem-native](https://github.com/pq-code-package/mlkem-native/) and
+[mldsa-native](https://github.com/pq-code-package/mldsa-native/) are ready for you to use. These implementations are
+formally verified, actively maintained, and already in widespread use. If you have any question or need help, please
+reach out to us.
+
+If you are not yet ready to deploy PQC yet but need support with other stages of PQ migration, please see the other
+projects of the [PQCA](https://pqca.org/).
 
 ## Repositories
 
-See [pq-code-package/repositories](https://github.com/orgs/pq-code-package/repositories) for the list of repositories under the PQCP.
+* [mlkem-native](https://github.com/pq-code-package/mlkem-native/): A secure, fast, and portable C90 implementation of
+FIPS 203 (ML-KEM).
+* [mldsa-native](https://github.com/pq-code-package/mldsa-native/): A secure, fast, and portable C90 implementation of
+FIPS 204 (ML-DSA).
+
+See [pq-code-package/repositories](https://github.com/orgs/pq-code-package/repositories) for the full list of
+repositories under the PQCP.
 
 ## Getting Involved
 
